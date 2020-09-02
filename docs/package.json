@@ -3,8 +3,8 @@
   "name": "docs",
   "version": "1.0.0",
   "scripts": {
-    "dev": "gatsby develop",
-    "build": "gatsby build",
+    "dev": "node init && gatsby develop",
+    "build": "node init && gatsby build",
     "deploy": "rm -rf public && gatsby build && gh-pages -d public"
   },
   "dependencies": {
